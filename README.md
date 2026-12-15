@@ -58,8 +58,8 @@ The proposed system follows a three-tier architecture:
 
 | File / Folder | Description |
 |---|---|
-| `FinPlan_report_updated.pdf` | Project report |
-| `FinPlan_Presentation_Updated.pptx` | Project presentation |
+| `PBL Project Documentation.pdf` | Project report |
+| `FinPlan_Presentation.pptx` | Project presentation |
 | `FinPlan_Source_Code_Snippets.md` | Illustrative source-code examples |
 | `FinPlan_API_Documentation.md` | Example API documentation |
 
